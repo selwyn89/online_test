@@ -1,0 +1,96 @@
+1.E-commerce Product Page
+Tech Stack: HTML, CSS, JavaScript, PHP/MySQL
+Features: Product listing, cart functionality.
+Learning Outcome: Backend integration and database connectivity.
+
+
+2.Online Quiz App
+Learning Outcome: State management and logic building.
+
+
+3.Weather App
+
+Tech Stack: HTML, CSS, JavaScript (API integration)
+Features: Fetch weather data using an API.
+Learning Outcome: Working with APIs and JSON.
+
+NGO Donation Portal
+
+Tech Stack: HTML, CSS, JavaScript, PHP
+Features: Payment gateway integration (sandbox mode).
+Learning Outcome: Secure transactions and backend handling.
+
+Event Registration Form
+
+Tech Stack: HTML, CSS, JavaScript
+Features: Form validation, confirmation page.
+Learning Outcome: DOM manipulation and form handling.
+
+Recipe Sharing Website
+
+Tech Stack: HTML, CSS, JavaScript
+Features: Cards for recipes, search functionality.
+Learning Outcome: Filtering and dynamic content display.
+
+Photo Gallery
+
+Tech Stack: HTML, CSS, JavaScript
+Features: Grid layout, lightbox effect.
+Learning Outcome: Image optimisation and interactive UI.
+
+Personal Portfolio Website
+
+Tech Stack: HTML, CSS, JavaScript
+Features: Responsive design, About Me section, Projects showcase.
+Learning Outcome: Basics of layout, styling, and interactivity.
+
+Landing Page for NGO
+
+Tech Stack: HTML, CSS, Bootstrap
+Features: Hero section, mission statement, contact form.
+Learning Outcome: Working with frameworks like Bootstrap for quick design.
+
+
+
+Simple Blog
+
+Tech Stack: HTML, CSS, JavaScript
+Features: Static pages for posts, navigation bar.
+Learning Outcome: Structuring content and navigation.
+
+
+1. Start with the Project Overview
+Briefly describe the project (e.g., SkillBridge – Registration & Attendance Portal), its purpose, and tech stack:
+HTML, CSS, JavaScript, PHP, PL/SQL
+
+Link to Testing Objectives
+Explain that after development, you applied software testing techniques to ensure reliability and security. Mention goals like:
+
+Validate functional correctness (forms, login, CRUD operations).
+Ensure data integrity (enrollment and attendance records).
+Verify security measures (CSRF, SQL injection prevention).
+3. Testing Types You Implemented
+
+Unit Testing
+Tested PHP functions (e.g., add_enrollment() procedure, login validation).
+Integration Testing
+Verified interaction between front-end forms and backend database.
+System Testing
+Checked complete workflows: registration → enrollment → attendance → report generation.
+Database Testing
+Tested PL/SQL triggers and procedures for correct updates and error handling.
+UI/UX Testing
+Ensured responsive design and proper rendering across devices.
+Security Testing
+Attempted invalid inputs, SQL injection, and CSRF token checks.
+4. Tools & Approach
+
+Manual Testing: Test cases documented for each module.
+Automation (Optional): Simple Selenium scripts for form validation and navigation.
+Test Data: Created valid and invalid datasets for edge cases.
+5. Deliverables for Interview
+
+Test Plan: Scope, objectives, resources.
+Test Cases: For login, enrollment, attendance, reports.
+Bug Report: Issues found and fixes applied.
+Screenshots: Before and after fixes.
